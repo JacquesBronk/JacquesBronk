@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:07:03+02:00",
+  "updated_at": "2026-11-29T02:07:02+02:00",
   "rows": [
     {
       "component": "k3s-cluster",
@@ -14,12 +14,12 @@
     {
       "component": "homelab-updates",
       "status": "Ready",
-      "detail": "1 commits yesterday"
+      "detail": "67 commits yesterday"
     },
     {
       "component": "home-automation",
       "status": "Ready",
-      "detail": "298 triggers yesterday"
+      "detail": "538 triggers yesterday"
     },
     {
       "component": "claude-tokens",
