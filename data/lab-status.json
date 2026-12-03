@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T02:07:05+02:00",
+  "updated_at": "2026-12-03T08:07:05+02:00",
   "rows": [
     {
       "component": "k3s-cluster",
       "status": "Ready",
-      "detail": "32 namespaces, 3 nodes"
+      "detail": "33 namespaces, 3 nodes"
     },
     {
       "component": "hailo8-vlm-detections",
