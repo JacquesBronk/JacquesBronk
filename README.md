@@ -36,13 +36,13 @@
 ```text
 COMPONENT               STATUS    DETAIL
 k3s-cluster             Ready     33 namespaces, 3 nodes
-hailo8-vlm-detections   Ready     1,107 detections yesterday
-homelab-updates         Ready     26 commits yesterday
-home-automation         Ready     3,476 triggers yesterday
+hailo8-vlm-detections   Ready     856 detections yesterday
+homelab-updates         Ready     15 commits yesterday
+home-automation         Ready     2,340 triggers yesterday
 claude-tokens           Burning   0 last 7 days 🔥
 ```
 
-<sub>↻ this section is pushed by a CronJob running in the cluster itself · last sync: 2026-12-04 20:07 SAST · if this is stale, the lab is probably on fire</sub>
+<sub>↻ this section is pushed by a CronJob running in the cluster itself · last sync: 2026-12-05 02:07 SAST · if this is stale, the lab is probably on fire</sub>
 
 ### `$ which --all skills`
 
