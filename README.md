@@ -37,12 +37,12 @@
 COMPONENT               STATUS    DETAIL
 k3s-cluster             Ready     34 namespaces, 3 nodes
 hailo8-vlm-detections   Ready     331 detections yesterday
-homelab-updates         Ready     109 commits yesterday
+homelab-updates         Ready     110 commits yesterday
 home-automation         Ready     978 triggers yesterday
 claude-tokens           Burning   0 last 7 days 🔥
 ```
 
-<sub>↻ this section is pushed by a CronJob running in the cluster itself · last sync: 2026-12-17 02:07 SAST · if this is stale, the lab is probably on fire</sub>
+<sub>↻ this section is pushed by a CronJob running in the cluster itself · last sync: 2026-12-17 08:07 SAST · if this is stale, the lab is probably on fire</sub>
 
 ### `$ which --all skills`
 
