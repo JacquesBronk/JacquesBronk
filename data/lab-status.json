@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:07:03+02:00",
+  "updated_at": "2026-12-18T02:07:04+02:00",
   "rows": [
     {
       "component": "k3s-cluster",
@@ -9,17 +9,17 @@
     {
       "component": "hailo8-vlm-detections",
       "status": "Ready",
-      "detail": "331 detections yesterday"
+      "detail": "588 detections yesterday"
     },
     {
       "component": "homelab-updates",
       "status": "Ready",
-      "detail": "110 commits yesterday"
+      "detail": "143 commits yesterday"
     },
     {
       "component": "home-automation",
       "status": "Ready",
-      "detail": "978 triggers yesterday"
+      "detail": "1,003 triggers yesterday"
     },
     {
       "component": "claude-tokens",
